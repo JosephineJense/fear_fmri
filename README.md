@@ -16,3 +16,9 @@ This project visualizes brain regions associated with fear using meta-analytic f
 | anatomical.nii.gz | Structural MRI scan used as the anatomical background. |
 | fear_uniformity-test_z_FDR_0.01.nii.gz | Functional Statistical map containing Z-scores associated with fear. |
 | README.md | Project description and documentation. |
+
+## Python Packages
+- Nilearn: Visualization of brain data
+- Nibabel: Loading MRI images and extracting voxel values
+- Matplotlib: Plotting the histogram
+- Pathlib: Locating MRI files
